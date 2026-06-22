@@ -4,15 +4,19 @@
 
 ### Research Intern @ IUAC | Full Stack Developer | Scientific Computing Enthusiast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](YOUR_LINKEDIN)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:YOUR_EMAIL)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](YOUR_PORTFOLIO)
+<p align="center">
+  <a href="https://www.linkedin.com/in/purnima-varshney-0673a02b8" target="_blank">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="38" />
+  </a>
+  <a href="https://github.com/Purnima211" target="_blank">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/github.png" width="38" />
+  </a>
+  <a href="mailto:purnimav2116@gmail.com">
+    <img src="https://img.icons8.com/color/48/000000/gmail--v1.png" width="38" />
+  </a>
+</p>
 
 </div>
-
----
 
 ## About Me
 
@@ -36,35 +40,43 @@
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 ### Languages
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+<p>
+  <img src="https://skillicons.dev/icons?i=c,python,java,js" />
+</p>
 
-### Web Development
+### Full Stack Development
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql" />
+</p>
 
-### Scientific Computing & ML
+### Scientific Computing & Machine Learning
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas)
-![Scikit Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=flat-square\&logo=scikitlearn)
+<p>
+  <img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+**Libraries & Tools:** NumPy • Pandas • Scikit-Learn • Matplotlib
+
+### Web3
+
+<p>
+  <img src="https://skillicons.dev/icons?i=solidity" />
+</p>
+
+**Technologies:** Ethereum • MetaMask
 
 ### Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=flat-square\&logo=visualstudiocode)
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
----
+
 
 ### Open To
 
