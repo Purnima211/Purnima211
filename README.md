@@ -1,72 +1,74 @@
-# Hey there 👋, I'm Purnima
+<div align="center">
 
-## 🚀 About Me
-🎓 Computer Science Student
+# Hi, I'm Purnima 👋
 
-💻 Aspiring Full Stack Developer
+### Research Intern @ IUAC | Full Stack Developer | Scientific Computing Enthusiast
 
-🌱 Currently learning Web Development, Data Structures & Algorithms
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](YOUR_LINKEDIN)
 
-🎮 Interested in Game Development and Software Engineering
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:YOUR_EMAIL)
 
-⚡ Love building projects and exploring new technologies
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](YOUR_PORTFOLIO)
 
- 🔗 Exploring Ethereum, Solidity & Web3
+</div>
 
-## 🛠 Tech Stack
+---
+
+## About Me
+
+* 🎓 B.Tech Computer Science Student
+* 🔬 Research Intern at IUAC (Inter-University Accelerator Centre)
+* 💻 Full Stack Developer with React, Node.js & MongoDB
+* 🤖 Exploring Machine Learning for Scientific Applications
+* ⚛️ Interested in Accelerator Physics & Scientific Computing
+* 🌱 Currently learning DSA, System Design and Advanced Web Technologies
+
+---
+
+## Research Interests
+
+* Data Acquisition Systems (DAQ)
+* Beam Position Monitoring (BPM)
+* Drift Tube Linac (DTL) Systems
+* Machine Learning for Accelerator Parameter Prediction
+* Scientific Computing
+* Experimental Data Analysis
+
+---
+
+## Tech Stack
 
 ### Languages
-- C
-- Python
-- Java
-- JavaScript
 
-### Frontend
-- HTML
-- CSS
-- React.js
-- Three.js
+![C](https://img.shields.io/badge/C-00599C?style=flat-square\&logo=c\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
 
-### Backend
-- Node.js
-- Express.js
+### Web Development
 
-### Database
-- MongoDB
-- MySQL
+![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=node.js)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb)
 
-### Web3
-- Solidity
-- Ethereum
-- MetaMask
+### Scientific Computing & ML
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas)
+![Scikit Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=flat-square\&logo=scikitlearn)
 
 ### Tools
-- Git
-- GitHub
-- VS Code
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github)
+![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=flat-square\&logo=visualstudiocode)
 
 ---
 
-## 🎯 Current Focus
+### Open To
 
-🚀 Developing scalable full-stack applications
-
-⛓️ Exploring blockchain and Web3 technologies
-
-🎨 Creating immersive 3D web experiences with Three.js
-
-📚 Strengthening problem-solving and software engineering skills
-
-🌱 Data Structures and Algorithms
-
----
-
-## 📫 Connect With Me
-
-💼 LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/purnima-varshney-0673a02b8/)
-
-
-📧 Email: [![Email](https://img.shields.io/badge/Email-Contact-red)](mailto:purnimav2116@gmail.com)
-
----
-
+* Research Internships
+* Software Engineering Internships
+* Machine Learning Projects
+* Scientific Computing Collaborations
